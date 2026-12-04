@@ -162,3 +162,22 @@ def translate_word():
     if not language:
         result_label.config(text="Select a language.")
         return
+
+
+
+
+
+
+    for english_word, language_data in translations.items():
+
+        if word == english_word:
+
+            translation = language_data[language]
+
+            result_label.config(
+                text=f"{language}: {translation}"
+            )
+
+            return
+
+    result_label.config(text="Word not available.")
