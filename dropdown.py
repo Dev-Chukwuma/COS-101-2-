@@ -1,4 +1,5 @@
-
+import tkinter as tk
+from tkinter import ttk
 
 translations = {
     "hello": {
@@ -182,7 +183,49 @@ def translate_word():
 
     result_label.config(text="Word not available.")
     
-    
+ 
+
+
+
+
+window = tk.Tk()
+
+window.title("Translation System")
+window.geometry("500x250")
+
+
+language_label = tk.Label(
+    window,
+    text="Select Language:"
+)
+
+language_label.pack()
+
+
+language_box = ttk.Combobox(
+    window,
+    values=languages,
+    state="readonly"
+)
+
+language_box.pack()
+
+
+word_label = tk.Label(
+    window,
+    text="Enter English Word:"
+)
+
+word_label.pack()
+
+
+word_entry = tk.Entry(
+    window,
+    width=30
+)
+
+word_entry.pack()
+        
     
     
 
