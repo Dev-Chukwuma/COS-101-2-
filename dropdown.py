@@ -142,3 +142,23 @@ translations = {
         "Tiv": "M sugh u Za Van"
     }
 }
+
+
+
+
+
+languages = ["Igbo", "Hausa", "Yoruba", "Idoma", "Tiv"]
+
+
+def translate_word():
+
+    word = word_entry.get().strip().lower()
+    language = language_box.get()
+
+    if not word:
+        result_label.config(text="Enter a word.")
+        return
+
+    if not language:
+        result_label.config(text="Select a language.")
+        return
