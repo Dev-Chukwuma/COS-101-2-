@@ -181,3 +181,27 @@ def translate_word():
             return
 
     result_label.config(text="Word not available.")
+    
+    
+    
+    
+
+
+translate_button = tk.Button(
+    window,
+    text="Translate",
+    command=translate_word
+)
+
+translate_button.pack()
+
+
+result_label = tk.Label(
+    window,
+    text=""
+)
+
+result_label.pack()
+
+
+window.mainloop()
