@@ -2,63 +2,101 @@
 
 ## Project Description
 
-A Python application that translates 20 English words and phrases into five Nigerian languages: Igbo, Hausa, Yoruba, Idoma, and Tiv.
+The Multilingual Translation System is a Python-based desktop application developed using Tkinter. It allows users to translate English words into five Nigerian indigenous languages: Igbo, Hausa, Yoruba, Idoma, and Tiv.
+
+The application provides a simple and user-friendly graphical interface where users can select their preferred Nigerian language from a dropdown menu, enter an English word, and view its translation.
 
 ## Features
 
-- Language selection
-- Translate individual words
-- Display available English words
-- View all translations
-- Change selected language
-- Interactive menu
+- Graphical User Interface (GUI) built with Tkinter.
+- Dropdown menu for selecting from five Nigerian languages.
+- Translation of individual English words.
+- Displays the translated word in the selected Nigerian language.
+- Simple and interactive user interface.
+
+## Languages Supported
+
+- Igbo
+- Hausa
+- Yoruba
+- Idoma
+- Tiv
 
 ## Technologies Used
 
 - Python
+- Tkinter
 - Git
 - GitHub
 
-## Group Members and Contributions
+## Application Screenshots
 
-### 1. Chukwuma Divine MC (Group leader)
+### Igbo Translation
+
+![Igbo Translation](screenshots/igbo.png)
+
+### Hausa Translation
+
+![Hausa Translation](screenshots/hausa.png)
+
+### Yoruba Translation
+
+![Yoruba Translation](screenshots/yoruba.png)
+
+### Idoma Translation
+
+![Idoma Translation](screenshots/idoma.png)
+
+### Tiv Translation
+
+![Tiv Translation](screenshots/tiv.png)
+
+## Group Members
+
+### 1. Chukwuma Divine MC (Group Leader)
 
 - Department: Computer Science
 - Matric Number: BHU/26/04/05/0092
-- Contribution: Created the translation dictionary and added translations for the five Nigerian languages.
+- Git ID : Dev-Chukwuma
 
 ### 2. Paschal Onyiocha
 
 - Department: Computer Science
 - Matric Number: BHU/26/04/05/0089
-- Contribution: Developed the welcome message and language selection function.
+- GitHub Username: paschalonyiocha7-bot
 
 ### 3. Ejeh Daniel Emmanuel
 
 - Department: Data Science
 - Matric Number: BHU/26/04/13/0005
-- Contribution: Developed the available words display and individual word translation functions.
+- GitHub Username: rileyemann
 
 ### 4. Usman Jonathan Shekwogaza
 
 - Department: Information Technology
 - Matric Number: BHU/26/04/10/0010
-- Contribution: Developed the full translation display and main menu functions.
+- GitHub Username: usmanjonathan94-png
 
 ### 5. Adashu Amatsesan Angyu
 
 - Department: Cyber Security
 - Matric Number: BHU/26/04/09/0034
-- Contribution: Developed the main function and integrated the application.
+- GitHub Username:amaadashu-ui 
 
 ## How to Run
 
-1. Clone the repository.
-2. Open the project folder.
+1. Clone the repository:
+
+   git clone YOUR_REPOSITORY_URL
+
+2. Navigate into the project directory:
+
+   cd Multilingual-Translation-System
+
 3. Run the application:
 
    python translator.py
 
 ## Conclusion
 
-This project demonstrates the use of Python to promote Nigerian indigenous languages through technology while providing practical experience in programming, teamwork, and GitHub collaboration.
+The Multilingual Translation System demonstrates how Python and graphical user interface development can be used to promote Nigerian indigenous languages through technology. It also provides practical experience in Python programming, GUI development, version control, and collaborative software development.
