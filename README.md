@@ -81,7 +81,7 @@ The application provides a simple and user-friendly graphical interface where us
 
 - Department: Cyber Security
 - Matric Number: BHU/26/04/09/0034
-- Git ID Username:amaadashu-ui 
+- Git ID: amaadashu-ui 
 
 ## How to Run
 
